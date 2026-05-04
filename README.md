@@ -4,7 +4,7 @@ Welcome to my GitHub! I'm a **student developer** passionate about **learning to
 
 ## About Me
 
-- 🎓 **Computer Science Student** learning programming and software development
+- 🎓 **IT Student** learning programming and software development
 - 🔭 Currently building projects in full-stack development, AI/ML, and data science
 - 🌱 Learning **Python, JavaScript, HTML/CSS** and exploring new technologies
 - 💡 Interested in **full-stack web development, AI/ML, wellness tech, and data-driven solutions**
